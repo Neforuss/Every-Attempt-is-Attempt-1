@@ -1,0 +1,34 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "neforus.every-attempt-is-attempt-1",
+	"name": "Every Attempt is Attempt 1",
+	"version": "v1.0.0",
+	"developer": "Neforus",
+	"description": "Every attempt slides in from off-screen, like the first attempt.",
+	"tags": ["gameplay", "offline"],
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"default": true
+		},
+		"practice": {
+			"type": "bool",
+			"name": "Apply in Practice Mode",
+			"description": "Use the first-attempt camera when respawning in practice mode.",
+			"default": true
+		},
+		"platformer": {
+			"type": "bool",
+			"name": "Apply in Platformer Levels",
+			"description": "Off by default: the first-attempt camera cannot scroll left of the level start.",
+			"default": false
+		}
+	}
+}
